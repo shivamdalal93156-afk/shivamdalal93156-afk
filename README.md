@@ -21,7 +21,7 @@
 Cutting SaaS and LLM spend through **model routing** and **caching** — not just another dashboard that reports the bill after it's already too late.
 
 `Node.js` `Express` `Redis` `Supabase (PostgreSQL)`
-**[→ github.com/shivamdalal93156-afk/Saascheckk](https://github.com/shivamdalal93156-afk/Saascheckk)**
+**[→ github.com/shivamdalal93156-afk/Saascheckk](https://www.saascheck.software/)**
 
 <br/>
 
